@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a PyropDB case study of gene set enrichment in three diabetic kidney disease datasets and trace recurrent genes to their curated records.">
+<title>PyropDB · Pyroptosis regulators in context</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<script defer src="assets/records.js"></script><script defer src="assets/explore.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/mark.svg" width="37" height="37" alt="">PyropDB</a>
+<nav aria-label="Sections"><a href="#case">Case study</a><a href="#reproduce">Reproduce</a><a href="https://pyropdb.scbdd.com/api-docs">API docs <span aria-hidden="true">↗</span></a></nav>
+<a class="btn dark" href="https://pyropdb.scbdd.com/">Open database <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="heading">
+<div class="eyebrow">PyropDB &nbsp; / &nbsp; Research companion</div>
+<h1 id="heading">Pyroptosis regulators <em>in context</em></h1>
+<div class="intro"><p>PyropDB connects genes and chemicals to the studies that describe their roles in pyroptosis. Explore how the evidence varies across species, diseases and experimental models.</p>
+<div class="tools"><a href="https://pyropdb.scbdd.com/download">Database downloads <span aria-hidden="true">↗</span></a><a href="assets/overview.svg" download>Graphical overview <span aria-hidden="true">↓</span></a></div></div>
+<figure><a class="overview" href="assets/overview.svg" aria-label="Open the full graphical overview"><picture><source media="(max-width: 760px)" srcset="assets/overview-mobile.svg" width="460" height="1272"><img src="assets/overview.svg" width="1200" height="406" alt="From 1,124 studies to 801 gene records, 1,741 chemical records and 119 associations across 94 diseases. The diabetic kidney disease case links 12 recurring genes to 16 database records."></picture></a><figcaption>Role annotations · 15 December 2026. Gene records · 16 December 2026.<span>Open the graphic for a closer look.</span></figcaption></figure>
+</section>
+<section id="case">
+<div class="eyebrow">Case study &nbsp; / &nbsp; Diabetic kidney disease</div>
+<h2>Which genes recur across datasets?</h2>
+<p class="lead">We ranked genes by their log₂ fold change in diabetic kidney disease (DKD) versus controls. The marker set showed negative enrichment in mouse renal cortex (NES −1.542, <i>P</i> = 0.028, FDR <i>q</i> = 0.023).</p>
+<details><summary>View all 12 enrichment results</summary><div class="tab"><table><caption>Gene set enrichment analysis across the three ranked profiles</caption><thead><tr><th>Dataset</th><th>Gene set</th><th>NES</th><th>Nominal <i>P</i></th><th>FDR <i>q</i></th></tr></thead><tbody><tr class=""><td>GSE96804</td><td>Driver</td><td>−0.999</td><td>0.459</td><td>0.453</td></tr><tr class=""><td>GSE96804</td><td>Suppressor</td><td>−1.183</td><td>0.145</td><td>0.469</td></tr><tr class=""><td>GSE96804</td><td>Marker</td><td>1.292</td><td>0.136</td><td>0.061</td></tr><tr class=""><td>GSE96804</td><td>All</td><td>−1.119</td><td>0.186</td><td>0.344</td></tr><tr class=""><td>GSE199838</td><td>Driver</td><td>−0.891</td><td>0.721</td><td>1.000</td></tr><tr class=""><td>GSE199838</td><td>Suppressor</td><td>−0.711</td><td>0.941</td><td>0.942</td></tr><tr class=""><td>GSE199838</td><td>Marker</td><td>−1.177</td><td>0.240</td><td>0.699</td></tr><tr class=""><td>GSE199838</td><td>All</td><td>−0.867</td><td>0.805</td><td>0.996</td></tr><tr class=""><td>GSE185616</td><td>Driver</td><td>−1.216</td><td>0.128</td><td>0.208</td></tr><tr class=""><td>GSE185616</td><td>Suppressor</td><td>1.083</td><td>0.257</td><td>0.273</td></tr><tr class="hit"><td>GSE185616</td><td>Marker</td><td>−1.542</td><td>0.028</td><td>0.023</td></tr><tr class=""><td>GSE185616</td><td>All</td><td>−1.134</td><td>0.205</td><td>0.235</td></tr></tbody></table></div><p class="note">NES is the normalized enrichment score. The highlighted result meets all three criteria of |NES| &gt; 1, nominal <i>P</i> &lt; 0.05 and false discovery rate <i>q</i> &lt; 0.25.</p></details>
+<p class="lead">We then looked for genes in the driver leading edges of at least two datasets. Each of the 12 genes below appeared in two datasets. Select a gene to see its fold changes and the records returned by PyropDB.</p>
+<div class="explore">
+<div class="picker"><div class="group"><h3>Both human datasets</h3><div class="genes">
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="ACSS2">ACSS2</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="CXCR4">CXCR4</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="GSDMA">GSDMA</button>
+<button aria-pressed="true" type="button" aria-controls="record" data-gene="KLF6">KLF6</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="NR4A1">NR4A1</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="RHOB">RHOB</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="S100A8">S100A8</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="S100A9">S100A9</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="TRPV4">TRPV4</button>
+</div></div>
+<div class="group"><h3>Human glomeruli and mouse cortex</h3><div class="genes">
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="GBP4">GBP4</button>
+</div></div>
+<div class="group"><h3>Human kidney tissue and mouse cortex</h3><div class="genes">
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="PCSK9">PCSK9</button>
+<button aria-pressed="false" type="button" aria-controls="record" data-gene="VTN">VTN</button>
+</div></div><p class="note">Groups indicate leading-edge membership. The selected records show the disease contexts curated in PyropDB.</p></div>
+<article class="record" id="record" aria-live="polite" aria-atomic="true">
+<h3>KLF6</h3><p>GSE96804 and GSE199838 both included KLF6 in the driver leading edge. <a href="https://doi.org/10.1097/SHK.0000000000001881">Gao et al. (2022)</a> studied KLF6 in sepsis-associated acute kidney injury.</p>
+<noscript>Enable JavaScript to select a gene or <a href="assets/api_gene_evidence_records.tsv">download the 16 records</a>.</noscript></article></div>
+<div class="files"><a href="assets/Fig5.pdf">Full figure <small>PDF</small></a><a href="assets/Fig5_source_data.tsv" download>Plot data <small>TSV</small></a><a href="assets/api_enrichment_summary.tsv" download>Enrichment <small>TSV</small></a><a href="assets/api_driver_consensus_genes.tsv" download>Fold changes and pairs <small>TSV</small></a><a href="assets/api_gene_evidence_records.tsv" download>Record index <small>TSV</small></a></div>
+</section>
+<section id="reproduce">
+<div class="eyebrow">Reproducibility &nbsp; / &nbsp; Python 3.12</div>
+<h2>Run the case study locally</h2>
+<div class="split"><div><h3>Replay the saved queries</h3><p>From the repository root, run this command with Python. It rebuilds the result tables from the archived queries without an internet connection or extra packages.</p><pre><code>python run.py --archive-only</code></pre></div>
+<div><h3>Rebuild the mouse analysis and Fig. 5</h3><p>In a fresh environment with Arial available, install the dependencies and run the workflow. The repository also includes scripts to rebuild both human rankings from GEO.</p><pre><code>python -m pip install -r requirements.txt
+python run.py --plot</code></pre></div></div>
+<p class="note"><a id="repourl" hidden>View source on GitHub ↗</a> The README includes installation instructions, input checks and file descriptions.</p>
+<div class="sources"><h3>Expression data from GEO</h3><ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96804">GSE96804 ↗</a>Human glomeruli · 41 DKD, 20 controls</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199838">GSE199838 ↗</a>Human kidney tissue · 3 DKD, 3 controls</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185616">GSE185616 ↗</a>Mouse renal cortex · 13 LacZAAV, 12 controls</li>
+</ul></div>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" width="30" height="30" alt="">PyropDB</a><a href="https://pyropdb.scbdd.com/">pyropdb.scbdd.com ↗</a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

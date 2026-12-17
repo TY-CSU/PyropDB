@@ -1,0 +1,17 @@
+gene	id	record_index	role	species	disease	confidence	api_url
+ACSS2	19	1	driver	Mouse	Acute Kidney Injury	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/ACSS2
+CXCR4	74	1	driver	Human, Mouse	Unknown	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/CXCR4
+GBP4	262	1	driver	Zebrafish	Bacterial Infections	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/GBP4
+GBP4	685	2	marker	Human	Bacterial Infections	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/GBP4
+GSDMA	326	1	driver	Mouse	Streptococcus	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/GSDMA
+GSDMA	693	2	marker	Human, Mouse	Streptococcus	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/GSDMA
+KLF6	183	1	driver	Mouse	Septic Acute Kidney Injury	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/KLF6
+NR4A1	783	1	driver	Human, Mouse	Ischemia-Stressed Fatty Liver	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/NR4A1
+PCSK9	279	1	driver	Human, Mouse	Unknown	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/PCSK9
+PCSK9	280	2	driver	Human, Mouse	Chronic Myocardial Ischemia	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/PCSK9
+RHOB	791	1	driver	Mouse	Septic Cardiomyopathy	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/RHOB
+S100A8	305	1	driver	Human, Mouse	Liver Fibrosis	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/S100A8
+S100A9	306	1	driver	Mouse	Acute Lung Injury	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/S100A9
+S100A9	307	2	driver	Human	Burn Injury	Predicted	https://pyropdb.scbdd.com/pyr/api/v1/genes/S100A9
+TRPV4	145	1	driver	Mouse	Cognitive Impairment	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/TRPV4
+VTN	379	1	driver	Human	Lupus Erythematosus	Validated	https://pyropdb.scbdd.com/pyr/api/v1/genes/VTN

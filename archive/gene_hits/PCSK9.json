@@ -1,0 +1,18 @@
+[
+  {
+    "id": 279,
+    "symbol": "PCSK9",
+    "role": "driver",
+    "species": "Human, Mouse",
+    "disease": "Unknown",
+    "confidence": "Validated"
+  },
+  {
+    "id": 280,
+    "symbol": "PCSK9",
+    "role": "driver",
+    "species": "Human, Mouse",
+    "disease": "Chronic Myocardial Ischemia",
+    "confidence": "Validated"
+  }
+]

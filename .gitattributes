@@ -1,0 +1,8 @@
+* text=auto eol=lf
+archive/** -text
+input/** -text
+*.gz binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.tsv -text

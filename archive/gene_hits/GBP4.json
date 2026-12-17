@@ -1,0 +1,18 @@
+[
+  {
+    "id": 262,
+    "symbol": "GBP4",
+    "role": "driver",
+    "species": "Zebrafish",
+    "disease": "Bacterial Infections",
+    "confidence": "Validated"
+  },
+  {
+    "id": 685,
+    "symbol": "GBP4",
+    "role": "marker",
+    "species": "Human",
+    "disease": "Bacterial Infections",
+    "confidence": "Validated"
+  }
+]

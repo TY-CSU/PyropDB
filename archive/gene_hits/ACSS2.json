@@ -1,0 +1,10 @@
+[
+  {
+    "id": 19,
+    "symbol": "ACSS2",
+    "role": "driver",
+    "species": "Mouse",
+    "disease": "Acute Kidney Injury",
+    "confidence": "Validated"
+  }
+]

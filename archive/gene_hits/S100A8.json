@@ -1,0 +1,10 @@
+[
+  {
+    "id": 305,
+    "symbol": "S100A8",
+    "role": "driver",
+    "species": "Human, Mouse",
+    "disease": "Liver Fibrosis",
+    "confidence": "Validated"
+  }
+]

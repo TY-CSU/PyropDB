@@ -1,0 +1,10 @@
+Resource	URL	Date	SHA256_of_original_GEO_file
+GSE185616 SOFT	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE185nnn/GSE185616/soft/GSE185616_family.soft.gz	2026-12-15	3dd4a2c6fe8630dcdc3d66e6527c6918167b8b64240a727c4bd7ca4e41cb51d9
+GSE185616 series matrix	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE185nnn/GSE185616/matrix/GSE185616_series_matrix.txt.gz	2026-12-15	cb395a8c8452ec599e0feb52b1c39ead3021de72659a87348fd29241dbea2c7c
+GSE185616 counts	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE185nnn/GSE185616/suppl/GSE185616_gene_counts.txt.gz	2026-12-15	25ca94a41aebbd5cb1c727d91b375c22c8cebb59e84adfb8c56351fd0f50dc86
+Human enrichment	https://pyropdb.scbdd.com/pyr/api/v1/enrichment	2026-07-17	
+Mouse enrichment	https://pyropdb.scbdd.com/pyr/api/v1/enrichment	2026-12-15	
+Public role annotations	https://pyropdb.scbdd.com/download	2026-12-15	
+Gene hits	https://pyropdb.scbdd.com/pyr/api/v1/genes/	2026-12-16	
+GSE96804 original human data	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96804/soft/GSE96804_family.soft.gz		10ea5f34dfdd21fc8bca71337792c16d3c3b7546e5229554f5e5917b7a7f67ba
+GSE199838 original human data	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199838/suppl/GSE199838_all_genes.xls.gz		b1252ad438d1e540b898a911b6067cc450d587be8ec083a8b6bd2505d6c5a46a

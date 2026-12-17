@@ -1,0 +1,7 @@
+-r ../requirements.txt
+GEOparse==2.0.4
+six==1.17.0
+statsmodels==0.15.0
+seaborn==0.13.2
+patsy==1.0.3
+tqdm==4.70.2

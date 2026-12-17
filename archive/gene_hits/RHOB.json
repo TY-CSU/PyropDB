@@ -1,0 +1,10 @@
+[
+  {
+    "id": 791,
+    "symbol": "RhoB",
+    "role": "driver",
+    "species": "Mouse",
+    "disease": "Septic Cardiomyopathy",
+    "confidence": "Validated"
+  }
+]

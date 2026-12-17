@@ -1,0 +1,10 @@
+[
+  {
+    "id": 145,
+    "symbol": "TRPV4",
+    "role": "driver",
+    "species": "Mouse",
+    "disease": "Cognitive Impairment",
+    "confidence": "Validated"
+  }
+]

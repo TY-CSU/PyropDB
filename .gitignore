@@ -1,0 +1,14 @@
+/results/
+/human_source/work/
+/.venv/
+/geo/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

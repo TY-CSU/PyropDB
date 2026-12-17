@@ -1,0 +1,18 @@
+[
+  {
+    "id": 326,
+    "symbol": "GSDMA",
+    "role": "driver",
+    "species": "Mouse",
+    "disease": "Streptococcus",
+    "confidence": "Validated"
+  },
+  {
+    "id": 693,
+    "symbol": "GSDMA",
+    "role": "marker",
+    "species": "Human, Mouse",
+    "disease": "Streptococcus",
+    "confidence": "Validated"
+  }
+]

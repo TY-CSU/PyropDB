@@ -1,0 +1,27 @@
+{
+  "dataset": "GSE96804",
+  "api_url": "https://pyropdb.scbdd.com/pyr/api/v1/enrichment",
+  "submitted_at_utc": "2026-07-17T11:30:50.352711+00:00",
+  "http_status": 200,
+  "request_attempt": 1,
+  "elapsed_seconds": 5.328,
+  "complete_profile_rows": 20000,
+  "request_bytes": 932342,
+  "request_sha256": "85a8ce2ecdd4430f304a51a1acf2c5724a8d6b399aed82f1d894681329a874eb",
+  "source_profile_sha256": "5c6be7bb3acbf3ae72adcd352219efb28ef111bdf14a95fbe3814965376f7000",
+  "response_bytes": 472073,
+  "response_sha256": "b341cf49ad677c94646d466662858a21248ad3619605b92e9d4555c9587f0ce7",
+  "returned_terms": [
+    "driver",
+    "suppressor",
+    "marker",
+    "all"
+  ],
+  "image_sha256": {
+    "driver": "8dcde18b67ab0ff8c25d9c5eb34b6d7c410f149ce5ce3f4a502051733d05fdc1",
+    "suppressor": "374dfe8767566608ced2667f334445c3a7674fd7c2767e3f59936db90984df0c",
+    "marker": "2faabc7702fb24c8fe2f35c51c16fcff8a79619d11148a750e32308afda8bc1f",
+    "all": "930beaae9bdaafaf00d573ea7711c5c9fe0c7fd101c6647e3226a8346001fb01"
+  },
+  "sampling_or_truncation": false
+}
